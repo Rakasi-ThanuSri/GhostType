@@ -5,13 +5,13 @@ Users can send messages, access synchronized content, and manage messages throug
 
 Features:
 
-User Registration and Login
-Admin Device Approval
-AES Encrypted Messaging
-OTP Protected Messages
-Auto-Expiring Messages
-Real-Time Message Synchronization
-Cross-Device Message Sharing
-Copy Messages to Clipboard
-Responsive User Interface
-3D Animated Background
+-User Registration and Login
+-Admin Device Approval
+-AES Encrypted Messaging
+-OTP Protected Messages
+-Auto-Expiring Messages
+-Real-Time Message Synchronization
+-Cross-Device Message Sharing
+-Copy Messages to Clipboard
+-Responsive User Interface
+-3D Animated Background
